@@ -1,9 +1,10 @@
 const mongoose = require("mongoose");
 const initData = require("./data.js");
 const Listing = require("../models/listing.js")
+PORT = 5000;
 
 
-const mongo = "mongodb://127.0.0.1:27017/Myproject";
+const mongo = "mongodb://localhost:27017/StayHub";
 
 main().then(()=>{
     console.log("connected to db");
